@@ -264,3 +264,4 @@ if __name__ == "__main__":
     pubblica_su_notion(rassegna)
     invia_su_telegram(rassegna)
     print("Fatto! Buona lettura.")
+
