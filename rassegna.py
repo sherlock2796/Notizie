@@ -202,6 +202,55 @@ def pubblica_su_notion(rassegna):
 
 
 # ---------------------------------------------------------------------------
+# 5. CONSEGNA EXTRA — manda la rassegna anche su Telegram (se configurato)
+# ---------------------------------------------------------------------------
+
+def _escape_html(testo):
+    """Telegram usa un mini-HTML: questi 3 caratteri vanno 'disinnescati'."""
+    return testo.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def invia_su_telegram(rassegna):
+    """Manda la rassegna in chat, un messaggio per categoria.
+
+    Funziona solo se i due segreti Telegram esistono: se mancano, la funzione
+    non fa nulla. Cosi' lo stesso script va bene sia con che senza Telegram.
+    """
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        print("Telegram non configurato: salto questo passaggio.")
+        return
+
+    oggi = datetime.now().strftime("%d/%m/%Y")
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+
+    # Un messaggio per categoria: cosi' restiamo sotto il limite di
+    # 4096 caratteri per messaggio imposto da Telegram
+    for cat in rassegna["categorie"]:
+        righe = [f"📰 <b>{_escape_html(cat['nome'])}</b> — {oggi}", ""]
+        for n in cat["notizie"]:
+            titolo = _escape_html(n["titolo"])
+            sintesi = _escape_html(n["sintesi"])
+            if n.get("link"):
+                righe.append(f"• <a href=\"{n['link']}\"><b>{titolo}</b></a>\n{sintesi}")
+            else:
+                righe.append(f"• <b>{titolo}</b>\n{sintesi}")
+            righe.append("")
+        testo = "\n".join(righe)[:4096]
+
+        r = requests.post(url, json={
+            "chat_id": chat_id,
+            "text": testo,
+            "parse_mode": "HTML",               # abilita grassetti e link
+            "disable_web_page_preview": True,   # niente anteprime ingombranti
+        }, timeout=30)
+        if r.status_code != 200:
+            print("Errore da Telegram:", r.status_code, r.text)
+    print("Messaggi Telegram inviati.")
+
+
+# ---------------------------------------------------------------------------
 # ESECUZIONE
 # ---------------------------------------------------------------------------
 
@@ -213,4 +262,5 @@ if __name__ == "__main__":
         sys.exit(1)
     rassegna = crea_rassegna(raccolta)
     pubblica_su_notion(rassegna)
+    invia_su_telegram(rassegna)
     print("Fatto! Buona lettura.")
