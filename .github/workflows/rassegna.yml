@@ -1,0 +1,42 @@
+# Questo file dice a GitHub Actions QUANDO e COME eseguire lo script.
+# Deve trovarsi esattamente nella cartella .github/workflows/ del repository.
+
+name: Rassegna stampa mattutina
+
+on:
+  # Esecuzione automatica a orario fisso (sintassi cron, in orario UTC!)
+  # "30 4 * * *" = ogni giorno alle 4:30 UTC, cioe' le 6:30 italiane d'estate
+  # e le 5:30 d'inverno. Se d'inverno la vuoi alle 6:30, cambia in "30 5 * * *".
+  schedule:
+    - cron: "30 4 * * *"
+  # Questa riga aggiunge un pulsante "Run workflow" nell'interfaccia di GitHub,
+  # cosi' puoi lanciare la rassegna a mano quando vuoi (utile per i test)
+  workflow_dispatch:
+
+jobs:
+  genera-rassegna:
+    runs-on: ubuntu-latest   # GitHub accende un piccolo server Linux per noi
+    steps:
+      # Passo 1: scarica il codice del repository sul server
+      - name: Scarica il codice
+        uses: actions/checkout@v4
+
+      # Passo 2: installa Python
+      - name: Installa Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Passo 3: installa le librerie elencate in requirements.txt
+      - name: Installa le librerie
+        run: pip install -r requirements.txt
+
+      # Passo 4: esegue lo script. Le tre variabili qui sotto vengono
+      # riempite con i valori salvati nei Secrets del repository:
+      # lo script le legge senza che compaiano mai nel codice o nei log.
+      - name: Genera e pubblica la rassegna
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
+        run: python rassegna.py
