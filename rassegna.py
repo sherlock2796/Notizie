@@ -131,9 +131,18 @@ ARTICOLI:
     print(f"Chiamo l'API di Claude ({MODELLO})...")
     risposta = client.messages.create(
         model=MODELLO,
-        max_tokens=6000,
+        max_tokens=16000,
         messages=[{"role": "user", "content": prompt}],
     )
+
+    # Controllo di sicurezza: stop_reason dice PERCHE' il modello ha smesso
+    # di scrivere. "end_turn" = ha finito da solo, tutto bene.
+    # "max_tokens" = ha sbattuto contro il tetto e la risposta e' troncata.
+    if risposta.stop_reason == "max_tokens":
+        print("ERRORE: la risposta di Claude e' stata troncata dal limite "
+              "max_tokens. Alza il valore di max_tokens nello script, oppure "
+              "riduci NOTIZIE_PER_CATEGORIA.")
+        sys.exit(1)
 
     testo = risposta.content[0].text.strip()
     # Rete di sicurezza: se il modello avesse messo dei ``` li togliamo
