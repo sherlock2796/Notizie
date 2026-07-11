@@ -4,11 +4,7 @@
 name: Rassegna stampa mattutina
 
 on:
-  # Esecuzione automatica a orario fisso (sintassi cron, in orario UTC!)
-  # "30 4 * * *" = ogni giorno alle 4:30 UTC, cioe' le 6:30 italiane d'estate
-  # e le 5:30 d'inverno. Se d'inverno la vuoi alle 6:30, cambia in "30 5 * * *".
-  schedule:
-    - cron: "30 4 * * *"
+ 
   # Questa riga aggiunge un pulsante "Run workflow" nell'interfaccia di GitHub,
   # cosi' puoi lanciare la rassegna a mano quando vuoi (utile per i test)
   workflow_dispatch:
