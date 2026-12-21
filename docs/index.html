@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Notizie</title>
+  <meta name="description" content="La mia rassegna stampa quotidiana">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Notizie">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icone/icona-180.png">
+  <link rel="icon" type="image/png" href="icone/icona-192.png">
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+  <header class="testata">
+    <div class="riga-titolo">
+      <div>
+        <h1>Notizie</h1>
+        <p class="aggiornato" id="aggiornato">Caricamento…</p>
+      </div>
+      <button class="aggiorna" id="aggiorna" type="button" aria-label="Aggiorna le notizie">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <nav class="filtri" id="filtri" aria-label="Categorie"></nav>
+  </header>
+
+  <main class="flusso" id="flusso"></main>
+  <div class="sentinella" id="sentinella" aria-hidden="true"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

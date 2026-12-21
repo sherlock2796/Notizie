@@ -5,20 +5,21 @@ Questo script fa queste cose, in sequenza:
   1. Scarica gli ultimi articoli dai feed RSS elencati in FEEDS
   2. Li impacchetta in un testo da mandare a Claude
   3. Chiede a Claude (modello Haiku) di selezionare, raggruppare e riassumere
-  4. Crea una nuova pagina su Notion con la rassegna del giorno
-  5. Manda la rassegna anche su Telegram
-Se qualcosa va storto, manda un avviso su Telegram con il motivo.
+  4. Salva la rassegna del giorno in docs/notizie.json, il file letto dall'app
+     (con lo storico degli ultimi GIORNI_STORICO giorni)
+Se qualcosa va storto, o un feed smette di funzionare, manda un avviso su
+Telegram con il motivo.
 
-Le informazioni segrete (chiave API Anthropic, token Notion, ID della
-pagina Notion, token e chat Telegram) NON sono scritte qui dentro: lo script
-le legge dalle "variabili d'ambiente", che su GitHub Actions vengono
-riempite dai Secrets.
+Le informazioni segrete (chiave API Anthropic, token e chat Telegram) NON
+sono scritte qui dentro: lo script le legge dalle "variabili d'ambiente",
+che su GitHub Actions vengono riempite dai Secrets.
 """
 
 import os
 import json
-import sys
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -30,6 +31,7 @@ from anthropic import Anthropic
 
 # Feed RSS divisi per argomento. Puoi aggiungere, togliere o cambiare
 # liberamente: basta che ogni voce sia l'indirizzo di un feed RSS valido.
+# I nomi delle categorie sono anche i filtri dell'app.
 FEEDS = {
     "Attualità": [
         "https://www.ansa.it/sito/ansait_rss.xml",
@@ -73,6 +75,15 @@ MODELLO = "claude-haiku-5-5"
 # Piu' alto = selezione piu' curata, ma piu' lento e un po' piu' caro.
 SFORZO = "medium"
 
+# Quanti giorni di notizie tenere nell'app
+GIORNI_STORICO = 30
+
+# Il file letto dall'app (la cartella docs/ e' il sito pubblicato)
+FILE_NOTIZIE = Path(__file__).resolve().parent / "docs" / "notizie.json"
+
+# Le date della rassegna sono quelle italiane
+FUSO = ZoneInfo("Europe/Rome")
+
 # Telegram accetta al massimo 4096 caratteri per messaggio: teniamo un margine
 LIMITE_TELEGRAM = 4000
 
@@ -81,9 +92,11 @@ LIMITE_TELEGRAM = 4000
 # ---------------------------------------------------------------------------
 
 def raccogli_articoli():
-    """Scarica tutti i feed e restituisce un dizionario categoria -> articoli."""
+    """Scarica tutti i feed. Restituisce il dizionario categoria -> articoli
+    e la lista dei feed che non hanno dato articoli recenti."""
     limite_tempo = datetime.now(timezone.utc) - timedelta(hours=FINESTRA_ORE)
     raccolta = {}
+    problemi = []
 
     for categoria, urls in FEEDS.items():
         articoli = []
@@ -113,10 +126,14 @@ def raccogli_articoli():
             if not feed.entries:
                 motivo = feed.get("bozo_exception") or f"stato HTTP {feed.get('status', '?')}"
                 print(f"     ATTENZIONE: feed vuoto o irraggiungibile ({motivo})")
+                problemi.append(f"{url}: vuoto o irraggiungibile ({motivo})")
+            elif trovati == 0:
+                print(f"     ATTENZIONE: nessun articolo delle ultime {FINESTRA_ORE} ore")
+                problemi.append(f"{url}: nessun articolo delle ultime {FINESTRA_ORE} ore")
         raccolta[categoria] = articoli
         print(f"  -> {categoria}: {len(articoli)} articoli recenti")
 
-    return togli_doppioni(raccolta)
+    return togli_doppioni(raccolta), problemi
 
 
 def _chiave(articolo):
@@ -159,7 +176,8 @@ def togli_doppioni(raccolta):
 
 # La "forma" esatta che la risposta di Claude deve avere. Passandola all'API
 # (structured outputs) Claude e' obbligato a rispettarla: ogni notizia avra'
-# sempre titolo, sintesi, fonte e link, e il JSON sara' sempre valido.
+# sempre titolo, sintesi, fonte e link, il nome della categoria sara' uno di
+# quelli di FEEDS e il JSON sara' sempre valido.
 SCHEMA_RASSEGNA = {
     "type": "object",
     "properties": {
@@ -168,7 +186,7 @@ SCHEMA_RASSEGNA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "nome": {"type": "string"},
+                    "nome": {"type": "string", "enum": list(FEEDS)},
                     "notizie": {
                         "type": "array",
                         "items": {
@@ -217,7 +235,9 @@ per categoria. Per ogni categoria:
 - ogni notizia deve comparire in una sola categoria in tutta la rassegna: se una
   notizia rientra in una categoria specifica, mettila li' e non in "{CATEGORIA_GENERALE}"
 - scrivi per ciascuna un titolo e una sintesi chiara di 2-3 frasi, in italiano
-- indica la fonte e conserva il link originale della notizia, copiato esattamente
+- come fonte scrivi solo il nome della testata (es. "ANSA", "Il Post", "BBC News",
+  "La Gazzetta dello Sport"), senza sezioni o indirizzi del sito
+- conserva il link originale della notizia, copiato esattamente
 
 ARTICOLI:
 {testo_articoli}"""
@@ -257,164 +277,77 @@ def _link_valido(notizia):
 
 
 # ---------------------------------------------------------------------------
-# 4. CONSEGNA — crea la pagina su Notion con la rassegna
+# 4. CONSEGNA — salva la rassegna nel file letto dall'app
 # ---------------------------------------------------------------------------
 
-def pubblica_su_notion(rassegna):
-    """Crea una nuova pagina Notion figlia della pagina indicata nei Secrets."""
-    token = os.environ["NOTION_TOKEN"]
-    pagina_madre = os.environ["NOTION_PARENT_PAGE_ID"]
+def salva_per_app(rassegna, adesso):
+    """Aggiunge le notizie di oggi a docs/notizie.json e tiene solo gli
+    ultimi GIORNI_STORICO giorni. Se la rassegna di oggi c'era gia' (per
+    esempio dopo un secondo lancio), viene sostituita."""
+    oggi = adesso.date().isoformat()
+    primo_giorno = (adesso.date() - timedelta(days=GIORNI_STORICO - 1)).isoformat()
 
-    oggi = datetime.now().strftime("%d/%m/%Y")
+    precedenti = []
+    if FILE_NOTIZIE.exists():
+        precedenti = json.loads(FILE_NOTIZIE.read_text(encoding="utf-8")).get("notizie", [])
+    # Le date sono scritte come 2026-12-21: confrontarle come testo funziona
+    tenute = [n for n in precedenti if primo_giorno <= n["data"] < oggi]
 
-    # Notion vuole il contenuto come lista di "blocchi" (titoli, paragrafi...)
-    blocchi = []
+    nuove = []
     for cat in rassegna["categorie"]:
-        # Un titolo di sezione per la categoria
-        blocchi.append({
-            "object": "block",
-            "type": "heading_2",
-            "heading_2": {"rich_text": [{"type": "text", "text": {"content": cat["nome"]}}]},
-        })
         for n in cat["notizie"]:
-            # Un punto elenco per notizia: titolo in grassetto (cliccabile)
-            # seguito dalla sintesi
-            link = _link_valido(n)
-            blocchi.append({
-                "object": "block",
-                "type": "bulleted_list_item",
-                "bulleted_list_item": {"rich_text": [
-                    {"type": "text",
-                     "text": {"content": n["titolo"], "link": {"url": link} if link else None},
-                     "annotations": {"bold": True}},
-                    {"type": "text", "text": {"content": f" — {n['sintesi']} ({n.get('fonte', '')})"}},
-                ]},
+            nuove.append({
+                "data": oggi,
+                "categoria": cat["nome"],
+                "titolo": n["titolo"].strip(),
+                "sintesi": n["sintesi"].strip(),
+                "fonte": n["fonte"].strip(),
+                "link": _link_valido(n) or "",
             })
+    if not nuove:
+        raise RuntimeError("Claude non ha restituito nessuna notizia")
 
-    corpo = {
-        "parent": {"page_id": pagina_madre},
-        "icon": {"type": "emoji", "emoji": "📰"},
-        "properties": {
-            "title": {"title": [{"type": "text", "text": {"content": f"Rassegna stampa — {oggi}"}}]},
-        },
-        "children": blocchi[:100],  # Notion accetta max 100 blocchi per richiesta
+    dati = {
+        "aggiornato": adesso.isoformat(timespec="seconds"),
+        "categorie": list(FEEDS),
+        "notizie": nuove + tenute,   # dalla piu' recente alla piu' vecchia
     }
-
-    print("Creo la pagina su Notion...")
-    r = requests.post(
-        "https://api.notion.com/v1/pages",
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Notion-Version": "2022-06-28",
-            "Content-Type": "application/json",
-        },
-        json=corpo,
-        timeout=30,
-    )
-    if r.status_code != 200:
-        raise RuntimeError(f"Notion ha risposto {r.status_code}: {r.text[:300]}")
-    print("Pagina creata:", r.json().get("url", "ok"))
+    FILE_NOTIZIE.parent.mkdir(parents=True, exist_ok=True)
+    FILE_NOTIZIE.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"Salvate {len(nuove)} notizie di oggi nell'app "
+          f"({len(nuove) + len(tenute)} in tutto, ultimi {GIORNI_STORICO} giorni)")
 
 
 # ---------------------------------------------------------------------------
-# 5. CONSEGNA EXTRA — manda la rassegna anche su Telegram (se configurato)
+# 5. AVVISI — un messaggio su Telegram quando qualcosa non va (se configurato)
 # ---------------------------------------------------------------------------
-
-def _escape_html(testo, virgolette=False):
-    """Telegram usa un mini-HTML: questi caratteri vanno 'disinnescati'.
-    Dentro un link (href) vanno disinnescate anche le virgolette."""
-    testo = testo.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    if virgolette:
-        testo = testo.replace('"', "&quot;")
-    return testo
-
 
 def telegram_configurato():
     """True se i due segreti Telegram esistono."""
     return bool(os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"))
 
 
-def _invia_messaggio_telegram(testo, html=True):
-    """Manda un singolo messaggio in chat. Se Telegram risponde con un errore,
-    solleva un'eccezione con il motivo."""
-    token = os.environ["TELEGRAM_BOT_TOKEN"]
-    dati = {
-        "chat_id": os.environ["TELEGRAM_CHAT_ID"],
-        "text": testo,
-        "disable_web_page_preview": True,   # niente anteprime ingombranti
-    }
-    if html:
-        dati["parse_mode"] = "HTML"         # abilita grassetti e link
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", json=dati, timeout=30)
-    if r.status_code != 200:
-        raise RuntimeError(f"Telegram ha risposto {r.status_code}: {r.text[:300]}")
-
-
-def _messaggi_categoria(cat, oggi):
-    """Prepara i messaggi di una categoria. Di solito e' uno solo; se le
-    notizie superano il limite di Telegram vengono divise su piu' messaggi,
-    senza mai tagliare una notizia (o un link) a meta'."""
-    intestazione = f"📰 <b>{_escape_html(cat['nome'])}</b> — {oggi}\n\n"
-    messaggi = []
-    testo = intestazione
-    for n in cat["notizie"]:
-        titolo = _escape_html(n["titolo"])
-        sintesi = _escape_html(n["sintesi"])
-        link = _link_valido(n)
-        if link:
-            voce = f"• <a href=\"{_escape_html(link, virgolette=True)}\"><b>{titolo}</b></a>\n{sintesi}\n\n"
-        else:
-            voce = f"• <b>{titolo}</b>\n{sintesi}\n\n"
-        # Se questa notizia non ci sta piu', chiudiamo il messaggio e ne
-        # iniziamo un altro
-        if len(testo) + len(voce) > LIMITE_TELEGRAM and testo != intestazione:
-            messaggi.append(testo.rstrip())
-            testo = intestazione
-        testo += voce
-    messaggi.append(testo.rstrip())
-    return messaggi
-
-
-def invia_su_telegram(rassegna):
-    """Manda la rassegna in chat, un messaggio per categoria.
-
-    Funziona solo se i due segreti Telegram esistono: se mancano, la funzione
-    non fa nulla. Cosi' lo stesso script va bene sia con che senza Telegram.
-    """
-    if not telegram_configurato():
-        print("Telegram non configurato: salto questo passaggio.")
-        return
-
-    oggi = datetime.now().strftime("%d/%m/%Y")
-
-    # Proviamo a mandare tutti i messaggi anche se uno fallisce, e alla fine
-    # segnaliamo l'errore
-    errori = []
-    for cat in rassegna["categorie"]:
-        for testo in _messaggi_categoria(cat, oggi):
-            try:
-                _invia_messaggio_telegram(testo)
-            except Exception as e:
-                print("Errore da Telegram:", e)
-                errori.append(str(e))
-    if errori:
-        raise RuntimeError(f"{len(errori)} messaggi non inviati. Primo errore: {errori[0]}")
-    print("Messaggi Telegram inviati.")
-
-
 def avvisa_su_telegram(messaggio):
-    """Manda un avviso su Telegram quando qualcosa va storto, cosi' se la
-    rassegna non arriva sai subito perche'."""
+    """Manda un avviso su Telegram, cosi' se la rassegna non arriva nell'app
+    (o un feed smette di funzionare) sai subito perche'.
+    Se i segreti Telegram non ci sono, non fa nulla."""
     if not telegram_configurato():
         return
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
     # Per sicurezza, togliamo dal messaggio eventuali segreti
-    for nome in ("ANTHROPIC_API_KEY", "NOTION_TOKEN", "TELEGRAM_BOT_TOKEN"):
+    for nome in ("ANTHROPIC_API_KEY", "TELEGRAM_BOT_TOKEN"):
         segreto = os.environ.get(nome)
         if segreto:
             messaggio = messaggio.replace(segreto, "***")
     try:
         # Testo semplice (niente HTML): l'errore puo' contenere caratteri strani
-        _invia_messaggio_telegram(f"⚠️ {messaggio}"[:LIMITE_TELEGRAM], html=False)
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", json={
+            "chat_id": os.environ["TELEGRAM_CHAT_ID"],
+            "text": f"⚠️ {messaggio}"[:LIMITE_TELEGRAM],
+            "disable_web_page_preview": True,
+        }, timeout=30)
+        if r.status_code != 200:
+            print(f"Telegram ha risposto {r.status_code}: {r.text[:300]}")
     except Exception as e:
         print("Non riesco a mandare l'avviso su Telegram:", e)
 
@@ -424,29 +357,22 @@ def avvisa_su_telegram(messaggio):
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    oggi = datetime.now().strftime("%d/%m/%Y")
+    adesso = datetime.now(FUSO)
+    oggi = adesso.strftime("%d/%m/%Y")
 
     try:
-        raccolta = raccogli_articoli()
+        raccolta, problemi_feed = raccogli_articoli()
         totale = sum(len(v) for v in raccolta.values())
         if totale == 0:
             raise RuntimeError("nessun articolo trovato: controlla gli indirizzi dei feed")
         rassegna = crea_rassegna(raccolta)
+        salva_per_app(rassegna, adesso)
     except Exception as e:
         avvisa_su_telegram(f"Rassegna del {oggi} non generata.\nMotivo: {e}")
         raise
 
-    # Notion e Telegram sono indipendenti: se uno dei due fallisce,
-    # l'altro parte lo stesso
-    errori = []
-    for nome, consegna in (("Notion", pubblica_su_notion), ("Telegram", invia_su_telegram)):
-        try:
-            consegna(rassegna)
-        except Exception as e:
-            print(f"Errore nella consegna su {nome}: {e}")
-            errori.append(f"{nome}: {e}")
-
-    if errori:
-        avvisa_su_telegram(f"Rassegna del {oggi}: problemi nella consegna.\n" + "\n".join(errori))
-        sys.exit(1)
+    # La rassegna c'e', ma qualche feed non ha portato notizie: avvisiamo
+    if problemi_feed:
+        avvisa_su_telegram(f"Rassegna del {oggi} pronta, ma alcuni feed non funzionano:\n"
+                           + "\n".join(problemi_feed))
     print("Fatto! Buona lettura.")

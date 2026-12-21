@@ -4,14 +4,28 @@
 name: Rassegna stampa mattutina
 
 on:
- 
   # Questa riga aggiunge un pulsante "Run workflow" nell'interfaccia di GitHub,
   # cosi' puoi lanciare la rassegna a mano quando vuoi (utile per i test)
   workflow_dispatch:
 
+# Il workflow salva le notizie nel repository (contents) e pubblica l'app
+# su GitHub Pages (pages, id-token)
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Due esecuzioni insieme salverebbero lo stesso file: la seconda aspetta
+concurrency:
+  group: rassegna
+  cancel-in-progress: false
+
 jobs:
   genera-rassegna:
     runs-on: ubuntu-latest   # GitHub accende un piccolo server Linux per noi
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
     steps:
       # Passo 1: scarica il codice del repository sul server
       - name: Scarica il codice
@@ -27,16 +41,60 @@ jobs:
       - name: Installa le librerie
         run: pip install -r requirements.txt
 
-      # Passo 4: esegue lo script. Le tre variabili qui sotto vengono
-      # riempite con i valori salvati nei Secrets del repository:
-      # lo script le legge senza che compaiano mai nel codice o nei log.
-      - name: Genera e pubblica la rassegna
+      # Passo 4: esegue lo script, che scrive docs/notizie.json. Le variabili
+      # qui sotto vengono riempite con i valori salvati nei Secrets del
+      # repository: lo script le legge senza che compaiano mai nel codice o nei log.
+      - name: Genera la rassegna
+        id: rassegna
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
-          # I due segreti Telegram sono opzionali: se non esistono,
-          # lo script salta semplicemente l'invio su Telegram
+          # I due segreti Telegram servono solo per gli avvisi di errore
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python rassegna.py
+
+      # Passo 5: salva il file delle notizie nel repository, cosi' domani lo
+      # script ritrova lo storico dei giorni precedenti
+      - name: Salva le notizie nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/notizie.json
+          if git diff --cached --quiet; then
+            echo "Nessuna novita' da salvare."
+            exit 0
+          fi
+          git commit -m "Rassegna del $(TZ=Europe/Rome date +%d/%m/%Y)"
+          for tentativo in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
+
+      # Passo 6: pubblica la cartella docs/ (l'app + le notizie) su GitHub Pages
+      - name: Prepara la pubblicazione
+        uses: actions/configure-pages@v5
+
+      - name: Carica l'app
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Pubblica l'app
+        id: pubblica
+        uses: actions/deploy-pages@v4
+
+      # Se la rassegna e' stata generata ma salvarla o pubblicarla non e'
+      # riuscito, avvisa su Telegram (gli altri errori li segnala lo script)
+      - name: Avviso se l'app non si aggiorna
+        if: failure() && steps.rassegna.outcome == 'success'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DETTAGLI: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then exit 0; fi
+          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ Rassegna del $(TZ=Europe/Rome date +%d/%m/%Y) generata, ma l'app non si e' aggiornata (errore nel salvataggio o nella pubblicazione). Dettagli: ${DETTAGLI}" \
+            > /dev/null
