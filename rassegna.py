@@ -60,6 +60,10 @@ FINESTRA_ORE = 24
 # Quante notizie chiedere a Claude per ogni categoria
 NOTIZIE_PER_CATEGORIA = 6
 
+# La categoria "generica": una notizia che compare anche in una categoria
+# piu' specifica (Politica, Mondo, Economia, Sport) viene tenuta solo li'
+CATEGORIA_GENERALE = "Attualità"
+
 # Il modello da usare: Haiku e' il piu' economico e veloce
 MODELLO = "claude-haiku-5-5"
 
@@ -110,7 +114,41 @@ def raccogli_articoli():
         raccolta[categoria] = articoli
         print(f"  -> {categoria}: {len(articoli)} articoli recenti")
 
-    return raccolta
+    return togli_doppioni(raccolta)
+
+
+def _chiave(articolo):
+    """Due articoli con lo stesso link sono lo stesso articolo.
+    Se manca il link si usa il titolo."""
+    return articolo["link"].strip().rstrip("/") or articolo["titolo"]
+
+
+def togli_doppioni(raccolta):
+    """Toglie gli articoli ripetuti (stesso link) in piu' categorie.
+
+    Lo stesso articolo esce spesso sia nel feed principale (Attualita') sia
+    in quello di sezione (es. Politica): lo teniamo solo nella categoria
+    specifica. Tra due categorie specifiche resta nella prima.
+    """
+    chiavi_specifiche = {_chiave(a) for cat, articoli in raccolta.items()
+                         if cat != CATEGORIA_GENERALE for a in articoli}
+    viste = set()
+    tolti = 0
+    pulita = {}
+    for categoria, articoli in raccolta.items():
+        tenuti = []
+        for a in articoli:
+            chiave = _chiave(a)
+            if chiave in viste or (categoria == CATEGORIA_GENERALE and chiave in chiavi_specifiche):
+                tolti += 1
+                continue
+            viste.add(chiave)
+            tenuti.append(a)
+        pulita[categoria] = tenuti
+    if tolti:
+        print(f"Tolti {tolti} articoli doppi tra categorie: "
+              + ", ".join(f"{c} {len(a)}" for c, a in pulita.items()))
+    return pulita
 
 
 # ---------------------------------------------------------------------------
@@ -171,8 +209,11 @@ def crea_rassegna(raccolta):
 
 Qui sotto trovi gli articoli usciti nelle ultime {FINESTRA_ORE} ore, gia' raggruppati
 per categoria. Per ogni categoria:
-- seleziona le {NOTIZIE_PER_CATEGORIA} notizie piu' importanti e rilevanti
+- seleziona le {NOTIZIE_PER_CATEGORIA} notizie piu' importanti e rilevanti (o meno, se gli
+  articoli non bastano: non inventare e non ripetere notizie per arrivare al numero)
 - elimina i doppioni (stessa notizia coperta da testate diverse: tienine una sola)
+- ogni notizia deve comparire in una sola categoria in tutta la rassegna: se una
+  notizia rientra in una categoria specifica, mettila li' e non in "{CATEGORIA_GENERALE}"
 - scrivi per ciascuna un titolo e una sintesi chiara di 2-3 frasi, in italiano
 - indica la fonte e conserva il link originale della notizia, copiato esattamente
 
