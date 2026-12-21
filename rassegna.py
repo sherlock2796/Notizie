@@ -33,7 +33,8 @@ from anthropic import Anthropic
 FEEDS = {
     "Attualità": [
         "https://www.ansa.it/sito/ansait_rss.xml",
-        "https://www.ilpost.it/feed/",
+        # Senza la barra finale: "/feed/" viene bloccato dal sito (errore 403)
+        "https://www.ilpost.it/feed",
     ],
     "Politica": [
         "https://www.ansa.it/sito/notizie/politica/politica_rss.xml",
@@ -46,7 +47,8 @@ FEEDS = {
         "https://www.ansa.it/sito/notizie/economia/economia_rss.xml",
     ],
     "Sport": [
-        "https://www.gazzetta.it/rss/home.xml",
+        # Ultime notizie Gazzetta (il vecchio rss/home.xml e' fermo al 2024)
+        "https://www.gazzetta.it/dynamic-feed/rss/section/last.xml",
         "https://www.ansa.it/sito/notizie/sport/sport_rss.xml",
     ],
 }
