@@ -15,11 +15,11 @@ jobs:
     steps:
       # Passo 1: scarica il codice del repository sul server
       - name: Scarica il codice
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Passo 2: installa Python
       - name: Installa Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
