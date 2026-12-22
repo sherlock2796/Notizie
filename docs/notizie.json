@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T19:22:13+01:00",
+ "aggiornato": "2026-12-22T06:21:33+01:00",
  "categorie": [
   "Attualità",
   "Politica",
@@ -8,6 +8,246 @@
   "Sport"
  ],
  "notizie": [
+  {
+   "data": "2026-12-22",
+   "categoria": "Attualità",
+   "titolo": "È il solstizio d'inverno, il giorno più breve dell'anno",
+   "sintesi": "Il solstizio cade alle 21:50 e segna il cambio di stagione, con appena 9 ore e mezza di luce. Da questo momento le giornate tornano progressivamente ad allungarsi.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Attualità",
+   "titolo": "Morto Lance Henriksen, attore di Terminator e Aliens",
+   "sintesi": "L'attore statunitense è morto a 86 anni. Era noto soprattutto per i ruoli in Terminator e Aliens.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/21/morto-lance-henriksen/"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Attualità",
+   "titolo": "Condannato all'ergastolo l'uomo che sedò e stuprò per anni la moglie",
+   "sintesi": "Philip Young è stato condannato all'ergastolo nel Regno Unito. Era accusato anche di aver invitato altri uomini a stuprare la moglie Joanne a sua insaputa.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/21/philip-young-ergastolo/"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Attualità",
+   "titolo": "Crioablazione, il freddo come alternativa al bisturi per i tumori al seno",
+   "sintesi": "Uno studio su tumori in stadio iniziale indica che il trattamento con il freddo può essere un'alternativa alla chirurgia. Nessuna traccia di malattia è stata rilevata dopo 7 mesi.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/crioablazione-il-freddo-come-alternativa-al-bisturi-per-i-tumori-al-seno_a603715f-f26b-41d1-907a-c3fa4a492fb2.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Attualità",
+   "titolo": "Ci sono voluti più di 30 anni per mantenere storta la torre di Pisa",
+   "sintesi": "Un intervento iniziato negli anni Novanta, quando la torre rischiava di crollare, l'ha fatta smettere di raddrizzarsi. Il monumento resta inclinato in modo stabile.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/21/torre-pisa-lavori-pendenza/"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Attualità",
+   "titolo": "Ansia per due barche con 110 migranti, in difficoltà davanti alla Libia",
+   "sintesi": "Alarm Phone segnala due barche in difficoltà davanti alla costa libica, con 110 migranti a bordo. Altre 35 persone sono state riportate nel Paese, mentre continuano gli sbarchi a Lampedusa.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/alarmphone-barcone-con-60-persone-a-bordo-in-difficolta-davanti-alla-libia_2dd4610f-ebb1-41bf-ad14-67aba977cc52.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Politica",
+   "titolo": "La manovra incassa la fiducia alla Camera, 216 sì",
+   "sintesi": "Il governo ottiene la fiducia sulla legge di bilancio con 216 sì, 134 no e 4 astenuti. Il voto finale è previsto per domani sera, poi il testo passerà al Senato.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_f64fc55e-b7bc-46b0-8542-eef7578f409c.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Politica",
+   "titolo": "Il campo largo trova l'intesa sul programma",
+   "sintesi": "Il centrosinistra ha raggiunto un accordo su un programma comune, con l'obiettivo dichiarato di far tornare l'Italia a crescere senza lasciare indietro nessuno. Sull'Ucraina la nota parla di sostegno e impegno per una pace negoziata.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Politica",
+   "titolo": "Mattarella: 'La strage di Lampedusa interpelli le coscienze di tutti'",
+   "sintesi": "Il presidente della Repubblica ha affermato che i morti a Lampedusa non possono essere trattati con noncuranza. Ha inoltre richiamato le istituzioni a rispettare i limiti della Carta.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-la-strage-di-lampedusa-interpelli-le-coscienze-di-tutti_3341ec5d-e6ea-4b9a-902b-a4965733f12a.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Politica",
+   "titolo": "E' morto Carlo Scognamiglio, ministro e presidente del Senato",
+   "sintesi": "Economista di orientamento liberale, da ministro della Difesa firmò il ddl che abolì la leva obbligatoria. Fu anche il più giovane presidente del Senato della storia repubblicana.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/addio-a-carlo-scognamiglio-e-stato-il-piu-giovane-presidente-del-senato_e5c6f92c-4ae5-4088-b11a-15d17cc4e109.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Politica",
+   "titolo": "Nuovo scossone al Mic, Giuli rimuove la capo di gabinetto Gemignani",
+   "sintesi": "Il ministro della Cultura ha rimosso la capo di gabinetto del ministero. La Procura di Roma ha aperto un'inchiesta per peculato.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/nuovo-scossone-al-mic-giuli-rimuove-la-capo-di-gabinetto-gemignani_d092eb5e-7fbd-4374-ad40-f47626712095.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Politica",
+   "titolo": "Dall'Irpef a Quota 64, le norme rimaste e quelle cambiate",
+   "sintesi": "Nella manovra restano alcune misure e ne cambiano altre rispetto alla bozza. Salta l'aumento dell'Ires per le banche, arriva il condono e sale l'imposta di soggiorno.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/dallirpef-a-quota-64-le-norme-rimaste-e-quelle-cambiate_dba3223c-98d9-47bf-9de1-bcaf2400daeb.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Il Congresso Usa approva i controlli per l'export di chip per l'IA",
+   "sintesi": "Il Congresso statunitense ha approvato una legge che rafforza i controlli sull'esportazione di microchip per l'intelligenza artificiale. Il provvedimento arriva dopo lo scandalo che ha coinvolto Nvidia.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_ef341529-8219-43fa-bbcc-c0f2fdadccc7.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Politico: ultimatum Usa all'Europa, accordo con Putin o nessuna protezione per Kiev",
+   "sintesi": "Secondo Politico, Washington chiede agli europei di trovare un'intesa con Mosca. Kushner spinge per un nuovo ordine di sicurezza sul continente.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Vertici Ue: 'deploriamo l'adozione degli Usa del Match Act'",
+   "sintesi": "Von der Leyen e Costa hanno espresso disapprovazione per la legge statunitense. Hanno affermato di voler trovare un accordo prima che entri in vigore.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_93b080fa-25ac-47ad-8729-edbbbcbd42e3.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Il Consiglio di Sicurezza approva Pollard come Segretaria generale Onu ad interim",
+   "sintesi": "L'alta funzionaria è stata confermata per acclamazione. Sostituirà António Guterres, ma resterà in carica solo dal 1° gennaio al 28 febbraio.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/il-consiglio-di-sicurezza-dice-si-a-pollard-segretaria-generale-onu-ad-interim_1ef50c1b-8267-4034-87f4-e3da2d1bc82d.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "La Groenlandia si era preparata alla cattura del suo primo ministro",
+   "sintesi": "Il governo groenlandese aveva predisposto un piano in caso di arresto del premier Nielsen da parte degli Stati Uniti. Il timore era un'operazione militare simile a quella avvenuta in Venezuela lo scorso gennaio.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/21/groenlandia-piano-cattura-primo-ministro-nielsen-stati-uniti/"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Emergenza El Niño lungo il fiume Paraguay, 25 morti",
+   "sintesi": "Il fiume Paraguay ha raggiunto livelli record, superando la storica piena del 1983. Migliaia di persone sono sfollate e l'allerta si estende anche all'Argentina.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/emergenza-el-nino-lungo-il-fiume-paraguay-25-morti-e-corso-dacqua-a-livelli-record_f83c06b8-595c-4af1-8958-bf9fd88ce728.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Economia",
+   "titolo": "Borsa: Milano torna sopra 50.000 punti",
+   "sintesi": "Il listino milanese è salito spinto da Stellantis e dal settore difesa, con Leonardo e Fincantieri in luce. Vola anche Bff Bank.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-torna-sopra-50.000-punti-spinta-da-stellantis-e-dalla-difesa_c4003485-8e57-4100-b83f-c2957c5387b2.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Economia",
+   "titolo": "Lo spread Btp-Bund chiude in aumento a 101 punti",
+   "sintesi": "Il differenziale tra titoli italiani e tedeschi è salito a 101 punti. Il rendimento del decennale italiano sale al 4,21%.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/lo-spread-btp-bund-chiude-in-aumento-a-101-punti_2d5f26b1-561a-472c-8212-a4651fd9a807.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Economia",
+   "titolo": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+   "sintesi": "L'Antitrust ha avviato un'istruttoria su possibili pratiche commerciali scorrette. Sotto esame ci sono le modifiche unilaterali agli abbonamenti.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_144d0e90-88f3-4591-9cfd-a05b60739517.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Economia",
+   "titolo": "Italian Sea Group va a Sri, il Tribunale stoppa Sanlorenzo",
+   "sintesi": "Il gruppo nautico passa alla Sri, mentre il Tribunale blocca l'offerta di Sanlorenzo. La firma è prevista per mercoledì.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/italian-sea-group-va-a-sri.-il-tribunale-stoppa-sanlorenzo_8ea73935-f347-4344-80a1-51cf72783e88.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Economia",
+   "titolo": "Ex Ilva, sindacati: riorganizzare turni Cornigliano per risparmiare su costi energia",
+   "sintesi": "Fim, Fiom, Uilm e Usb hanno presentato i termini di un'intesa per ridurre i costi energetici. La proposta riguarda la riorganizzazione dei turni nello stabilimento di Cornigliano.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/ex-ilva-sindacati-riorganizzare-turni-cornigliano-per-risparmiare-su-costi-energia_5164fde5-ee68-4364-9d66-5a3295adb3d3.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Economia",
+   "titolo": "Armani porta in Thailandia l'ospitalità di lusso",
+   "sintesi": "Il marchio realizzerà un hotel e residenze a Bangkok, sviluppati con la società emiratina Eagle Hills. La struttura sarà pronta nel 2030.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/armani-porta-in-thailandia-lospitalita-di-lusso-un-hotel-e-residenze-a-bangkok_284947b4-c47f-435d-8f98-7e51f2eb79de.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Sport",
+   "titolo": "Inter-Lazio, la partita da due trofei",
+   "sintesi": "La finale di Supercoppa può anche decidere il campionato, perché chi vince a San Siro si lancia per lo scudetto. Gattuso punta su una difesa migliore, Chivu su più soluzioni in attacco.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/supercoppa-inter-lazio-l-analisi-perche-decide-lo-scudetto.shtml"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Sport",
+   "titolo": "Aston Villa, colpo a Stamford Bridge: Emery piega il Chelsea in 10",
+   "sintesi": "I Villans hanno battuto il Chelsea e portano a 12 le partite senza sconfitte. Si candidano a un ruolo da protagonisti nella corsa alle prime posizioni.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Calcio/Premier-League/21-12-2026/aston-villa-impresa-a-stamford-bridge-emery-piega-il-chelsea-anche-in-10.shtml"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Sport",
+   "titolo": "Nike scarica Durant dopo 19 anni",
+   "sintesi": "Il colosso americano ha interrotto con effetto immediato il rapporto con la stella di Houston. Secondo Espn, il motivo è l'investimento di Durant in una nuova lega giovanile, di cui è socio anche LeBron James.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Nba/21-12-2026/nike-interrompe-il-contratto-a-vita-con-kevin-durant-dopo-19-anni.shtml"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Sport",
+   "titolo": "Psg, quasi un miliardo di perdite in sette anni",
+   "sintesi": "Il bilancio al 30 giugno 2026 si è chiuso in rosso, con una stima tra i 50 e i 70 milioni di euro. Pesa la crisi del mercato dei diritti televisivi della Ligue 1.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Calcio/Ligue-1/21-12-2026/psg-bilancio-in-rosso-un-miliardo-di-perdite-in-sette-anni.shtml"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Sport",
+   "titolo": "Tradizione e innovazione, il Foro Italico si rinnova",
+   "sintesi": "Il progetto prevede un investimento da 330 milioni di euro. I vertici di Sport e Salute parlano di un Foro del futuro.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/21/tradizione-e-innovazione-il-foro-italico-si-rinnova_6f400d20-2f0c-4810-86f8-e5995afe8dae.html"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "Sport",
+   "titolo": "Neymar rinnova il suo contratto con il Santos fino al 2027",
+   "sintesi": "L'attaccante resterà al club brasiliano fino al 2027. Il rinnovo gli consentirà anche di tornare in Copa Libertadores.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/neymar-rinnova-il-suo-contratto-con-il-santos-fino-al-2027_981ddae1-d510-4336-a78f-3336884ab991.html"
+  },
   {
    "data": "2026-12-21",
    "categoria": "Attualità",
