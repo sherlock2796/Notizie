@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T06:21:33+01:00",
+ "aggiornato": "2026-12-23T06:21:33+01:00",
  "categorie": [
   "Attualità",
   "Politica",
@@ -8,6 +8,246 @@
   "Sport"
  ],
  "notizie": [
+  {
+   "data": "2026-12-23",
+   "categoria": "Attualità",
+   "titolo": "Clint Eastwood è morto a 96 anni",
+   "sintesi": "Il regista e attore americano è morto a 96 anni. Prima interprete di western all'italiana e polizieschi, è stato poi uno dei registi più importanti della storia del cinema.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/23/clint-eastwood-morto/"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Attualità",
+   "titolo": "Condannata in appello una setta di Novara per violenze su minori",
+   "sintesi": "Quattro donne sono state condannate in appello per violenze sessuali su minori all'interno di una setta attiva nella provincia di Novara. La sentenza conferma la gravità dei fatti contestati.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/22/setta-bestioline-novara-condanna-appello/"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Attualità",
+   "titolo": "Condannato lo staff medico di Maradona",
+   "sintesi": "Il neurochirurgo Leopoldo Luque e la psichiatra Agustina Cosachov sono stati condannati per omicidio legato alla morte di Diego Maradona. La famiglia chiede ora che si indaghi sui mandanti.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/hanno-ucciso-diego-condannato-lo-staff-medico-di-maradona-_692e010f-59be-4051-92ae-fccfb610911d.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Attualità",
+   "titolo": "Un astrofilo italiano scopre una supernova",
+   "sintesi": "Un astrofilo italiano ha individuato un'esplosione stellare distante milioni di anni luce. L'evento, una supernova, è stato identificato analizzando i dati pubblici del telescopio Rubin.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/un-astrofilo-italiano-scopre-unesplosione-stellare-distante-milioni-di-anni-luce_337d9689-6691-4752-b371-53eb3654dd5e.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Attualità",
+   "titolo": "Servono da 10 a 22 ore al giorno per una vita sana",
+   "sintesi": "Secondo gli esperti, attività fisica, sonno e stili di vita salubri riducono il rischio di malattie. La sfida più difficile, però, è trovare il tempo necessario per tutte queste attività.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Attualità",
+   "titolo": "Risparmio degli italiani: quanto patrimonio hanno le famiglie",
+   "sintesi": "Un approfondimento sul patrimonio delle famiglie italiane e su come stanno cambiando gli investimenti. Il quadro mostra le scelte di risparmio di chi vive in Italia.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/native/ansacom/2026/12/22/risparmio-degli-italiani-quanto-patrimonio-hanno-le-famiglie-e-come-cambiano-gli_bd0cc70a-9ed3-4b51-8a2a-b99195868dd5.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Politica",
+   "titolo": "Il governo impugna la legge dell'Umbria sul fine vita",
+   "sintesi": "Il Consiglio dei ministri ha deciso di portare alla Consulta la legge regionale dell'Umbria sul suicidio assistito. Il ricorso si basa su una serie di parametri di costituzionalità.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/cdm-il-governo-impugna-la-legge-dellumbria-sul-fine-vita_bee2b1e1-06a5-4115-9886-1381ab445e15.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Politica",
+   "titolo": "Kiev incrina l'intesa nel campo largo",
+   "sintesi": "Sull'Ucraina il centrosinistra non trova una posizione comune e +Europa minaccia di sfilarsi. Intanto si ragiona sulle primarie tra Conte e Schlein, previste a febbraio.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Politica",
+   "titolo": "La Camera approva la manovra con 210 sì",
+   "sintesi": "L'aula di Montecitorio ha approvato la legge di bilancio con 210 voti favorevoli e 139 contrari. Il testo passa ora al Senato.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_d0de886e-0a88-412b-b257-2c06a64f5ee2.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Politica",
+   "titolo": "Il registro degli orfani di femminicidio diventa legge",
+   "sintesi": "Il Senato ha approvato in via definitiva con voto unanime l'istituzione del registro degli orfani di femminicidio. Tra le testimonianze, quella di Giuseppe Delmonte, rimasto orfano a 18 anni.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/ok-definitivo-al-registro-degli-orfani-di-femminicidi-voto-unanime-al-senato_4ae9192e-62dc-4e79-84f7-1f9adceee874.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Politica",
+   "titolo": "Il decreto Campi Flegrei è legge",
+   "sintesi": "Il Senato ha dato l'ok definitivo al decreto che prevede un piano straordinario per l'area vicino Napoli, sotto la regia di Fico. Il M5s ha votato sì, Pd e Iv si sono astenuti e Avs ha votato no.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-decreto-campi-flegrei-e-legge.-ok-al-senato-il-m5s-vota-si_b2abba8b-942b-4112-8787-febabc340583.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Politica",
+   "titolo": "Election day e Consulta, le variabili per il voto anticipato in primavera",
+   "sintesi": "Nel governo crescono i timori di logoramento e restano dubbi sull'accorpamento tra elezioni politiche e amministrative. Il possibile voto anticipato in primavera dipende da più fattori.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/election-day-e-consulta-le-variabili-per-il-voto-anticipato-in-primavera_68ea1502-8577-4c04-9625-d3792d7d4237.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Il nuovo premier israeliano Eisenkot incontra Trump",
+   "sintesi": "Il nuovo primo ministro israeliano ha incontrato per la prima volta Donald Trump in Florida. Al centro del colloquio c'è soprattutto la questione iraniana.",
+   "fonte": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Il sindaco di Belgrado arrestato per corruzione",
+   "sintesi": "In Serbia il sindaco di Belgrado è stato arrestato con l'accusa di non aver dichiarato fondi e beni all'agenzia anticorruzione. Il caso arriva in un momento di forte tensione politica nel Paese.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/22/serbia-sindaco-belgrado-arrestato/"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Russia e Ucraina intensificano gli attacchi ai ponti prima della tregua di Natale",
+   "sintesi": "Russia e Ucraina hanno aumentato gli attacchi contro i ponti alla vigilia della prima tregua natalizia. Kiev sostiene di aver lanciato con successo un nuovo missile balistico di produzione nazionale.",
+   "fonte": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Trump: se Hamas non si disarma sosterremo un intervento di Israele",
+   "sintesi": "Il presidente Usa ha dichiarato che sosterrebbe un'operazione israeliana contro Hamas nel caso il movimento non si disarmi. Ha però precisato che la decisione spetta al premier Eisenkot.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_8113a040-5de3-401f-9dc5-c67be56a33cc.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Ucciso in Colombia alias 'Mario', capo della Segunda Marquetalia",
+   "sintesi": "In Colombia è stato ucciso alias 'Mario', capo della Segunda Marquetalia, gruppo di dissidenti delle Farc. Il presidente De La Espriella ha annunciato cinque morti nel raid.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/ucciso-in-colombia-alias-mario-capo-della-segunda-marquetalia_198af04c-abcf-4855-a65e-efeb80160cb0.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Nel sud-est del Perù almeno 23 morti per una frana",
+   "sintesi": "Una frana nel sud-est del Perù ha causato la morte di almeno 23 persone. Le autorità stanno proseguendo le operazioni di ricerca e soccorso nella zona colpita.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/22/peru-frana-morti/"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Economia",
+   "titolo": "Ex Ilva: ok del Cdm al piano per il rilancio industriale di Taranto",
+   "sintesi": "Il Consiglio dei ministri ha approvato il Piano degli investimenti per Taranto. L'obiettivo è la riconversione e la diversificazione produttiva della città e della provincia.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Economia",
+   "titolo": "Via libera definitivo alla riforma della legge quadro sull'artigianato",
+   "sintesi": "Il Consiglio dei ministri ha approvato in via definitiva la riforma della legge quadro sull'artigianato. Il ministro Urso la definisce un momento storico, dopo un'attesa di oltre 40 anni.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Economia",
+   "titolo": "Ifis cederà a Hoist Finance il 75% dei suoi Npl per 1 miliardo",
+   "sintesi": "Ifis ha firmato un accordo per cedere a Hoist Finance il 75% dei suoi crediti deteriorati per un miliardo di euro. Hipoges otterrà l'esclusiva per la piattaforma di gestione.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_1c32f5f6-c33c-49e8-9145-1093a4e7a8a5.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Economia",
+   "titolo": "Il Cdm approva il decreto Net-zero per l'industria green",
+   "sintesi": "Il governo ha varato il decreto Net-zero, che punta a favorire gli investimenti nell'industria verde. Urso parla di regole chiare, tempi certi e recupero di autonomia strategica anche rispetto alla Cina.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/cdm-approva-decreto-net-zero-per-gli-investimenti-dellindustria-green_6f4f0aa9-c615-4c55-8a5e-2ee4541adff2.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Economia",
+   "titolo": "Lo spread Btp-Bund chiude in rialzo a 105 punti base",
+   "sintesi": "Lo spread tra Btp e Bund ha chiuso la giornata in rialzo a 105 punti base. Il rendimento dei decennali italiani è salito di 7 punti al 4,28%.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/lo-spread-btp-bund-chiude-in-rialzo-a-105-punti-base_8f505b0c-fb13-4d04-a4ec-983432320475.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Economia",
+   "titolo": "Borsa: Milano chiude in rialzo, l'indice Ftse Mib a 50.635 punti",
+   "sintesi": "Piazza Affari ha chiuso in rialzo di 0,59%, con l'indice Ftse Mib a 50.635 punti. Sono andati bene Banco, Azimut e Nexi, mentre i tecnologici hanno sofferto.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-chiude-in-rialzo-059_224e08ff-08b3-4e85-9959-567606a774ef.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Sport",
+   "titolo": "2-1 all'Inter, la Lazio vince la Supercoppa",
+   "sintesi": "Al Meazza la Lazio ha battuto l'Inter 2-1 e si è aggiudicata la Supercoppa italiana. Decisiva la doppietta di Isaksen, non bastando il gol di Spence per i nerazzurri.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/2-1-allinter-la-lazio-vince-la-supercoppa_4d7196e8-0156-477d-8a04-460280ea44d4.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Sport",
+   "titolo": "Eurolega, Virtus Bologna batte il Real Madrid 113-105",
+   "sintesi": "La Virtus Bologna ha battuto il Real Madrid 113-105 e ha centrato il quarto successo consecutivo in Eurolega. Procida è stato il miglior realizzatore con 23 punti, mentre Frazier ha trascinato la squadra nel finale.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Eurolega/22-12-2026/eurolega-virtus-bologna-real-madrid-113-05.shtml"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Sport",
+   "titolo": "La Corte Suprema spagnola conferma la condanna di Rubiales",
+   "sintesi": "La Corte Suprema spagnola ha confermato la condanna di Luis Rubiales per il bacio non consensuale alla calciatrice Jenni Hermoso dopo la finale mondiale del 2023. La decisione chiude il percorso giudiziario sul caso.",
+   "fonte": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Sport",
+   "titolo": "Coppa del Mondo di sci, Lara Colturi vince lo slalom di Courchevel",
+   "sintesi": "La sciatrice che gareggia per l'Albania ha conquistato lo slalom notturno di Courchevel con oltre un secondo di vantaggio sulle inseguitrici. Dopo la vittoria cresce il suo vantaggio in Coppa del Mondo.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/22-12-2026/coppa-del-mondo-di-sci-lara-colturi-vince-lo-slalom-di-courchevel.shtml"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Sport",
+   "titolo": "Coppa Italia di pallanuoto, Recco batte Brescia e vince la ventesima coppa",
+   "sintesi": "La Pro Recco ha battuto Brescia 14-13 e ha vinto la sua ventesima Coppa Italia. Il gol decisivo, assegnato dopo l'intervento del Var, è arrivato a due secondi dalla fine.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/22/pallanuoto-recco-batte-brescia-e-vince-la-sua-ventesima-coppa-italia_47f3c393-8c55-442e-8e81-5555e8447a93.html"
+  },
+  {
+   "data": "2026-12-23",
+   "categoria": "Sport",
+   "titolo": "Nba: è ufficiale, Las Vegas avrà una nuova franchigia dal 2029",
+   "sintesi": "I proprietari della Nba hanno votato all'unanimità l'ingresso di una nuova franchigia a Las Vegas dal 2029. I coniugi Nancy e Bill Laurie pagheranno 13 miliardi di dollari.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/nba-e-ufficiale-las-vegas-avra-una-nuova-franchigia-dal-2029_66b1812a-e898-49d8-bf14-28c342f9b3cb.html"
+  },
   {
    "data": "2026-12-22",
    "categoria": "Attualità",
