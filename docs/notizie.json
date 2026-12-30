@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T06:21:38+01:00",
+ "aggiornato": "2026-12-30T06:21:33+01:00",
  "categorie": [
   "Attualità",
   "Politica",
@@ -8,6 +8,246 @@
   "Sport"
  ],
  "notizie": [
+  {
+   "data": "2026-12-30",
+   "categoria": "Attualità",
+   "titolo": "È morto Marley, il cane cieco con il brevetto da soccorritore di Protezione civile",
+   "sintesi": "Marley, cane cieco, è morto. Negli anni scorsi, nonostante le sue difficoltà, era riuscito a ottenere la certificazione da soccorritore della Protezione civile.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/morto-il-cane-cieco-con-il-brevetto-da-soccorritore-di-protezione-civile_50dd9e2e-ae40-4ade-801d-08289df6771b.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Attualità",
+   "titolo": "Nuovo record per Curiosity, è la missione più longeva sulla superficie di Marte",
+   "sintesi": "Il rover Curiosity della NASA ha raggiunto il primato di missione più longeva mai operata sulla superficie di Marte. Per festeggiare il traguardo ha scattato un selfie.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/nuovo-record-per-curiosity-e-la-missione-piu-longeva-sulla-superficie-di-marte_46fe5c5f-cbe0-4ddc-a754-9e78018ba210.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Attualità",
+   "titolo": "Coldiretti, per il cenone di Capodanno la spesa media a famiglia è di 93 euro",
+   "sintesi": "Secondo Coldiretti la spesa media per il cenone di Capodanno è di 93 euro a famiglia. La cifra più alta si registra al Centro, con una media di 110 euro.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/canale_terraegusto/notizie/in_breve/2026/12/29/coldiretti-per-il-cenone-di-capodanno-la-spesa-media-a-famiglia-e-di-93-euro_749a5b08-a48b-4946-82bb-0844179eb94a.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Attualità",
+   "titolo": "Ragazza uccisa a Bologna, si pensa sia una giovane scomparsa",
+   "sintesi": "A Bologna è stato trovato il corpo di una ragazza, con il volto tumefatto e parzialmente carbonizzato. Gli inquirenti stanno verificando la segnalazione di una giovane scomparsa, arrivata dal Brasile.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Attualità",
+   "titolo": "Un esponente di spicco del crimine organizzato della Corsica è stato ucciso nel centro di Cannes",
+   "sintesi": "Un esponente di rilievo della criminalità organizzata corsa è stato ucciso in pieno centro a Cannes. L'episodio è stato seguito dalla polizia francese.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/29/esponente-criminalita-corsica-ucciso-cannes/"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Attualità",
+   "titolo": "Nelle proteste per il possibile ritorno di Sheikh Hasina in Bangladesh sono morte almeno 17 persone",
+   "sintesi": "Le manifestazioni legate al possibile ritorno in patria dell'ex prima ministra Sheikh Hasina hanno causato almeno 17 morti. La situazione resta tesa nel Paese.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2026/12/29/bangladesh-proteste-ritorno-sheikh-hasina-persone-morte/"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Politica",
+   "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
+   "sintesi": "Il Senato ha approvato la legge di bilancio con la fiducia. Meloni parla di scelte responsabili, mentre le opposizioni criticano il provvedimento.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Politica",
+   "titolo": "Valditara: 'Gli studenti segnalino i prof che fanno propaganda'",
+   "sintesi": "Il ministro Valditara invita gli studenti a segnalare gli insegnanti che fanno propaganda in classe. Pd e M5s replicano duramente, chiedendo di non alimentare un clima di sospetto nelle scuole.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/valditara-gli-studenti-segnalino-i-prof-che-fanno-propaganda_53f2cb4f-9a72-456c-8f37-7a74c85047f3.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Politica",
+   "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
+   "sintesi": "La premier Meloni rivendica una manovra seria e responsabile, con risorse destinate a famiglie, imprese, sanità e crescita. Secondo lei resta ancora molto da fare per un'Italia più forte e più giusta.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_fd610836-e818-407e-ae46-c53c88acbf99.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Politica",
+   "titolo": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+   "sintesi": "Il Consiglio dei ministri ha approvato un nuovo decreto legge con aiuti all'Ucraina. Il sottosegretario Fazzolari ha spiegato che l'invio di armi a Kiev non avverrà prima della fine del 2027.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_510d2be0-2ea7-472b-b170-2b99baaf8c04.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Politica",
+   "titolo": "L'Aula del Senato approva le dimissioni di Garavaglia e Giusy Versace",
+   "sintesi": "Il Senato ha approvato le dimissioni del leghista Garavaglia e dell'ex atleta paralimpica Giusy Versace. Al loro posto subentrano Colombo e Casolati.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Politica",
+   "titolo": "Il governo non strappa con Trump, l'opposizione insorge. Tajani: 'Nessuna criticità per gli italiani a Cuba'",
+   "sintesi": "Il ministro degli Esteri Tajani ha dichiarato che non ci sono criticità per i circa 1.500 italiani presenti a Cuba. Ha aggiunto che si comprendono gli Usa ma che l'opzione militare non è la soluzione, mentre l'opposizione attacca il governo.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+   "sintesi": "Il presidente Trump ha detto che i colloqui del segretario di Stato Rubio con Cuba procedono bene. Ha però avvertito che gli Usa sono pronti a un nuovo raid se necessario.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+   "sintesi": "Il presidente brasiliano Lula ha telefonato al leader cubano Díaz-Canel, esprimendo solidarietà dopo l'attacco statunitense. Il Brasile critica il Consiglio di sicurezza Onu e denuncia l'uso della forza.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Putin parla con Diaz-Canel, 'dagli Usa violazione del diritto internazionale'",
+   "sintesi": "Il presidente russo Putin ha sentito il leader cubano Díaz-Canel, esprimendo solidarietà a Cuba. Entrambi hanno definito l'azione militare statunitense una violazione del diritto internazionale.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_0304a75f-ce8a-48ff-a2f7-363a622cba6c.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Feijoo, 'ho accettato dal re l'incarico di formare il nuovo governo'",
+   "sintesi": "Alberto Núñez Feijóo, leader del Partito popolare, ha accettato dal re di Spagna l'incarico di formare un nuovo governo. Ha definito l'incarico un onore e una responsabilità.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_9e1f99d4-c505-48cb-a636-789533b66d0a.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+   "sintesi": "Nella notte la capitale ucraina Kiev è stata colpita da raid russi, che hanno causato un morto e quattro feriti. Stasera entrerà in vigore la tregua di Capodanno.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Milei vende la cittadinanza argentina per 500 mila dollari o un milione in bond",
+   "sintesi": "Con una nuova legge, l'Argentina mette in vendita la cittadinanza in cambio di investimenti significativi. Servono almeno 500mila dollari o un milione in bond, in controtendenza con molti Paesi che hanno cancellato programmi simili.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/milei-vende-la-cittadinanza-argentina-per-500-mila-dollari-o-un-milione-in-bond_fb466add-1697-4dec-bcf3-61a0e3bc243f.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Economia",
+   "titolo": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
+   "sintesi": "Cambia l'assetto azionario del Polo strategico nazionale per l'innovazione digitale della Pubblica amministrazione. I nuovi soci sono Tim con il 45%, Leonardo con il 35% e Poste Italiane con il 20%.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Economia",
+   "titolo": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+   "sintesi": "Piazza Affari chiude in lieve rialzo, con l'indice Ftse Mib a 51.582 punti e una crescita dello 0,36%. Le Borse europee restano complessivamente caute.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Economia",
+   "titolo": "Il gas in calo (-4%) a 64 euro al Megawattora",
+   "sintesi": "Sul mercato di Amsterdam, punto di riferimento per l'Europa, il prezzo del gas scende del 4% fino a 64 euro al Megawattora.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_7b632ed8-4527-473e-b8a2-978275248074.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Economia",
+   "titolo": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
+   "sintesi": "Lo spread tra Btp e Bund chiude in lieve crescita, a 107 punti base. Il rendimento del titolo decennale del Tesoro si attesta al 4,35%.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a10a470c-18d9-4c1d-8e4e-2eea6d892174.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Economia",
+   "titolo": "Manovra, famiglie, imprese, sanità, scuola: tutte le misure",
+   "sintesi": "Una panoramica delle principali misure della manovra, dal taglio dell'Irpef allo stop al bollo auto e al condono. Restano però alcuni nodi ancora da sciogliere.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Economia",
+   "titolo": "Consob contro l'abusivismo finanziario, nel 2026 record oscuramenti siti",
+   "sintesi": "Nel 2026 la Consob ha oscurato un numero record di siti abusivi, raddoppiati negli ultimi due anni. Gli interventi riguardano anche le cripto-attività.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/consob-contro-labusivismo-finanziario-nel-2026-record-oscuramenti-siti_6684605b-c451-45e4-970e-242bab4eb0f7.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Sport",
+   "titolo": "Onde anomali, coinvolte due barche: disperso in mare Diogenes Vinicius, portiere 25enne del Santos",
+   "sintesi": "Il portiere del Santos Diogenes Vinicius, 25 anni, è disperso in mare dopo essere stato coinvolto nelle onde anomale. Nell'incidente sono morte due donne e un neonato, mentre 25 persone sono rimaste coinvolte o ferite.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Calcio/Estero/30-12-2026/disperso-in-mare-il-portiere-del-santos-diogenes-vinicius.shtml"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Sport",
+   "titolo": "Modena batte Piacenza con super Mati ed è alla Final Four di Coppa dopo sei anni",
+   "sintesi": "La Valsa Group Modena ha battuto Piacenza e si è qualificata alla Final Four di Coppa Italia per la prima volta dopo sei anni. La vittoria riscatta le sconfitte subite ai quarti dell'anno scorso e ai playoff scudetto.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Volley/30-12-2026/volley-coppa-italia-modena-in-semifinale.shtml"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Sport",
+   "titolo": "Everton-Manchester City 0-0: il City non passa, l'Arsenal può scappare",
+   "sintesi": "Everton e Manchester City hanno pareggiato 0-0 in Premier League, con Rulli protagonista e Donnarumma in panchina. Il risultato favorisce l'Arsenal, che può allungare in classifica.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Calcio/Premier-League/29-12-2026/premier-league-everton-city-0-0-tottenham-brighton-1-1.shtml"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Sport",
+   "titolo": "Basket: Schio vince la Supercoppa femminile, battuta Venezia 74-62",
+   "sintesi": "Schio ha vinto la Supercoppa femminile di basket battendo Venezia 74-62. È il quindicesimo titolo per le Orange, con Conde miglior marcatrice con 21 punti.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/29/basket-schio-vince-la-supercoppa-femminile-battuta-venezia-74-62_3631dfa2-ab1c-47ce-90e7-10aa3a43d004.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Sport",
+   "titolo": "Nba: Green saluta i Warriors dopo 14 anni, a Golden State arriva Davis",
+   "sintesi": "Draymond Green lascia i Golden State Warriors dopo 14 anni. Con un maxi-scambio a sorpresa con Washington arriva Davis, e il club punta al titolo.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/29/nba-green-saluta-i-warriors-dopo-14-anni-a-golden-state-arriva-davis_cd9558be-50ec-461a-acaf-be6972cd7833.html"
+  },
+  {
+   "data": "2026-12-30",
+   "categoria": "Sport",
+   "titolo": "Addio a Fede Brignone a Cortina: cerimonia, ultima discesa e festa finale",
+   "sintesi": "Il programma per salutare Federica Brignone prevede una cerimonia ufficiale sabato 16 gennaio in Piazza delle Poste a Cortina. Domenica è previsto l'ultimo superG sulla Olympia delle Tofane, seguito da una festa con il pubblico.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/29-12-2026/addio-federica-brignone-a-cortina-il-riconoscimento-il-superg-e-la-festa-nel-parterre.shtml"
+  },
   {
    "data": "2026-12-29",
    "categoria": "Attualità",
