@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T06:21:30+01:00",
+ "aggiornato": "2027-01-02T06:21:28+01:00",
  "categorie": [
   "Attualità",
   "Politica",
@@ -8,6 +8,246 @@
   "Sport"
  ],
  "notizie": [
+  {
+   "data": "2027-01-02",
+   "categoria": "Attualità",
+   "titolo": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
+   "sintesi": "Alcune banche hanno sospeso per precauzione i servizi di home banking su indicazione del Cse, in seguito ad attacchi hacker. Fino al 4 gennaio i clienti non possono effettuare bonifici né operazioni online.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Attualità",
+   "titolo": "Milano ricorda le vittime di Crans",
+   "sintesi": "In piazza Duomo sono stati scanditi i 41 nomi delle vittime del rogo di Crans-Montana. Il padre di una delle vittime ha chiesto che il Comune svizzero si vergogni.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Attualità",
+   "titolo": "Almeno 25 migranti morti al largo della Tunisia nella tragedia di Capodanno",
+   "sintesi": "Un gommone carico di migranti ha urtato una piattaforma al largo della Tunisia, causando almeno 25 morti, tra cui molti bambini. Le autorità avvertono che il bilancio potrebbe aggravarsi.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Attualità",
+   "titolo": "Un petardo gli esplode tra le mani, muore 28enne. A Capodanno 300 feriti",
+   "sintesi": "Durante la notte di Capodanno si contano circa 300 feriti in Italia. Un 28enne è morto dopo che un petardo gli è esploso tra le mani, mentre le forze dell'ordine hanno sequestrato un numero elevato di armi da sparo.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Attualità",
+   "titolo": "Polizia locale, più facile consultare le banche dati sulle persone fermate",
+   "sintesi": "Una nuova infrastruttura tecnologica consentirà agli agenti della polizia locale di consultare direttamente in strada alcune banche dati nazionali. L'obiettivo è avere informazioni più rapide sulle persone fermate.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2027/01/01/polizia-locale-accesso-ced-banche-dati/"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Attualità",
+   "titolo": "Ivan Graziani faceva a modo suo",
+   "sintesi": "Trent'anni fa è morto Ivan Graziani, uno dei cantautori italiani più originali. Il suo ricordo riporta alla luce un artista più giocoso e leggero, oggi meno ricordato.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2027/01/01/ivan-graziani-30-anni/"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Politica",
+   "titolo": "Al TgLa7 inizia l'era Floris, 'raffronteremo le parole ai fatti'",
+   "sintesi": "Giovanni Floris ha firmato il primo editoriale nel suo primo giorno da direttore del TgLa7. Il suo debutto nella conduzione del telegiornale arriverà più avanti.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/floris-debutta-da-direttore-del-tg-la7-raffronteremo-le-parole-ai-fatti_e1614e26-a518-4588-9dd7-9e96ceda9a7f.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Politica",
+   "titolo": "Verso le primarie, Pd e 5s avanti al di là della Consulta",
+   "sintesi": "Si avvicinano le primarie del centrosinistra, con Pd e M5s in primo piano. Anche Spadafora ha annunciato un proprio candidato, e si ipotizzano come date per i gazebo il 28 febbraio o il 7 marzo.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/verso-le-primarie-pd-e-5s-avanti-al-di-la-della-consulta_0ee8943f-d48d-40f2-bd53-aa76e29f2670.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Politica",
+   "titolo": "È morto Ettore Salvini, padre del leader della Lega",
+   "sintesi": "È morto Ettore Salvini, padre di Matteo Salvini, leader della Lega. Giorgia Meloni ha espresso la sua vicinanza a Matteo in questo momento di grande dolore.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-padre-del-leader-della-lega_469c7615-bed1-4457-8ef9-dd3a10b4e89f.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Politica",
+   "titolo": "Mattarella, conflitti di inusitata drammaticità e minacce nucleari",
+   "sintesi": "Nel messaggio di fine anno il presidente Mattarella ha lanciato l'allarme su conflitti di inusitata drammaticità e sul ritorno delle minacce nucleari. Ha messo in guardia contro l'illusione che un algoritmo possa governare dinamiche escalatorie.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_0346cb36-5e6f-454d-a14a-ad7bf6ffc644.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Politica",
+   "titolo": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'",
+   "sintesi": "Giorgia Meloni ha risposto al messaggio del presidente Mattarella, assicurando l'impegno per un ordine mondiale fondato su pace e diritto. Al Colle c'è stato un applauso bipartisan, con apprezzamento per il passaggio sui giovani e per l'allarme sull'intelligenza artificiale.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Politica",
+   "titolo": "Fontana, dal Papa monito a un uso responsabile dell'intelligenza artificiale",
+   "sintesi": "Il presidente della Camera Fontana ha riportato il monito del Papa a un uso responsabile dell'intelligenza artificiale. Ha anche sottolineato che la pace resta la più grande speranza per il 2027.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/fontana-dal-papa-monito-a-un-uso-responsabile-dellintelligenza-artificiale_0040a36b-d097-4f32-97e2-227e256fd907.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Trump: 'Abbiamo attaccato l'Iran'. Dubbi sulla sorte di Mojtaba Khamenei",
+   "sintesi": "Il presidente Trump ha annunciato di aver attaccato l'Iran, dichiarando che una vittoria è preferibile a un accordo. Teheran ha risposto con missili e droni contro Israele e altri paesi della regione, mentre restano dubbi sulla sorte della guida suprema Mojtaba Khamenei.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei._2b47a11f-84c8-426a-a446-0a3c81645f10.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "In Colombia un bombardamento dell'esercito contro un gruppo armato ha ucciso 29 persone",
+   "sintesi": "Un attacco aereo contro un gruppo paramilitare in Colombia ha causato almeno 29 morti. Il nuovo presidente De la Espriella ha promesso di impiegare tutta l'autorità e le capacità della Forza pubblica.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/offensiva-contro-le-guerriglie-in-colombia-29-morti-in-un-bombardamento-dellesercito_5d73386d-faa4-4c27-ab0d-08cbd8fc8d6d.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "C'è qualche informazione in più sui droni di Cuba",
+   "sintesi": "Il regime cubano ha ammesso che il sito bombardato dagli Stati Uniti produceva droni, sostenendo però che fossero per uso difensivo. Un report dell'intelligence americana sarebbe stato alla base delle accuse.",
+   "fonte": "Il Post",
+   "link": "https://www.ilpost.it/2027/01/01/report-intelligence-stati-uniti-droni-cuba/"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Gb, ritirato il personale dell'ambasciata in Iran per motivi di sicurezza",
+   "sintesi": "Il Regno Unito ha ritirato il personale diplomatico dall'ambasciata in Iran per motivi di sicurezza. La sede diplomatica continuerà però a operare da remoto, per il timore di una ripresa degli attacchi statunitensi.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_65e82283-0aa2-4316-bc91-f640bea9078e.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "La fragile tregua di Capodanno, sei morti tra le accuse incrociate",
+   "sintesi": "La tregua di Capodanno tra Russia e Ucraina è fragile e sono già morte sei persone. Kiev denuncia assalti russi nonostante lo stop ai missili, e il cessate il fuoco risulta solo parziale.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Mondo e geopolitica",
+   "titolo": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
+   "sintesi": "Donald Trump ha bloccato l'importazione di auto cinesi e ha portato al 35% i dazi sui prodotti canadesi. Il premier Carney accusa Washington di aver violato gli accordi, mentre Pechino minaccia dure contromisure.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Economia",
+   "titolo": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+   "sintesi": "Ricorrono i 25 anni dell'euro, considerato il cemento dell'integrazione europea. La moneta unica arriva però in un anno definito il più pericoloso per il futuro comune dei Ventisette.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Economia",
+   "titolo": "Saldi al via, 16 milioni di famiglie a caccia di affari con un budget di 137 euro",
+   "sintesi": "I saldi partono dal 5 gennaio in tutta Italia, dopo il via in Valle d'Aosta. Secondo Confcommercio 16 milioni di famiglie cercheranno affari con un budget medio di 137 euro.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Economia",
+   "titolo": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+   "sintesi": "Da oggi scattano i nuovi pedaggi autostradali, con un aumento del 2,1%. Il ministero delle Infrastrutture lo definisce un rincaro contenuto e in linea con l'inflazione programmata.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Economia",
+   "titolo": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
+   "sintesi": "Nel 2027 sono previsti due aumenti delle accise sulle sigarette. Il primo scatterà a gennaio e il secondo a inizio luglio.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Economia",
+   "titolo": "Condono, cedolare e bonus, tutte le novità per la casa del 2027",
+   "sintesi": "Sono state illustrate le novità fiscali per la casa nel 2027. Restano confermate le detrazioni per le ristrutturazioni e le agevolazioni sui mobili.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Economia",
+   "titolo": "Musk l'uomo più ricco del mondo nel 2026, ha un patrimonio di 953 miliardi",
+   "sintesi": "Secondo Forbes, Elon Musk è l'uomo più ricco del mondo nel 2026, con un patrimonio di 953 miliardi di dollari. La cifra supera il valore di mercato di Samsung e il Pil dell'Argentina.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/musk-luomo-piu-ricco-del-mondo-nel-2026-ha-un-patrimonio-di-953_96d6550a-8210-4d96-adbf-38872ecac1dc.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Sport",
+   "titolo": "Premier: il Leeds batte l'Everton e va al quarto posto",
+   "sintesi": "Nell'anticipo della 19ª giornata il Leeds ha battuto 3-1 l'Everton e sale al quarto posto in classifica. Il successo è arrivato in casa, con Okafor decisivo.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/premier-il-leeds-batte-leverton-e-va-al-quarto-posto_dded6528-2581-4d4e-9d25-ea5c66b2d6cf.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Sport",
+   "titolo": "Muore a 24 anni il brasiliano Sales",
+   "sintesi": "Il calciatore brasiliano Sales, punta del Mamelodi, è morto a 24 anni. Poche ore prima aveva sfidato il Psg, e poi è stato coinvolto in uno scontro in allenamento che si è rivelato fatale.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Sport",
+   "titolo": "Simone Inzaghi torna dopo l'operazione e vince il big match di Saudi Pro League",
+   "sintesi": "Simone Inzaghi è tornato in panchina dopo l'operazione e ha visto la sua squadra vincere 1-0 contro l'Al Hilal di Cristiano Ronaldo. Con il successo la squadra allunga in vetta alla classifica.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/simone-inzaghi-torna-dopo-loperazione-e-vince-il-big-match-di-saudi-pro_cbf2b73b-7228-433d-82f9-a4296a86623a.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Sport",
+   "titolo": "Il Real Madrid prende il 16enne Gabriel: 'Realizzo un sogno'",
+   "sintesi": "Il Real Madrid ha ufficializzato l'acquisto del talento inglese Gabriel, 16 anni, dopo aver chiuso l'accordo con il Manchester United. Il giovane ha commentato dicendo di realizzare un sogno.",
+   "fonte": "ANSA",
+   "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/il-real-madrid-prende-il-16enne-gabriel-realizzo-un-sogno_ed71725f-a6fe-4e0d-bb9e-f8a86e0ff770.html"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Sport",
+   "titolo": "I Los Angeles Lakers cambiano proprietà: accordo con Iger e Kushner",
+   "sintesi": "La storica franchigia dei Los Angeles Lakers sarà rilevata da una cordata guidata dall'ex ad della Disney Iger e dal fratello del genero di Trump Kushner. Per il passaggio definitivo manca solo il voto favorevole del consiglio della lega.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Nba/01-01-2027/los-angeles-lakers-venduti-a-iger-e-kushner-si-attende-il-via-libera-nba.shtml"
+  },
+  {
+   "data": "2027-01-02",
+   "categoria": "Sport",
+   "titolo": "Honda dura con Moreira: 'Inaccettabile guidare sotto l'effetto dell'alcol'",
+   "sintesi": "Dopo l'incidente del 24 dicembre, la Honda ha diffuso una nota ufficiale di condanna nei confronti del pilota brasiliano Moreira. Il team ha già rivolto un richiamo formale al pilota e valuterà provvedimenti.",
+   "fonte": "La Gazzetta dello Sport",
+   "link": "https://www.gazzetta.it/Moto/moto-GP/01-01-2027/motogp-honda-manda-ultimatum-a-moreira.shtml"
+  },
   {
    "data": "2027-01-01",
    "categoria": "Attualità",
